@@ -1,0 +1,252 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #ffffff;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== Top Bar ===== */
+.topbar {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  font-size: 14px;
+  padding: 8px 0;
+  letter-spacing: 0.5px;
+}
+
+/* ===== Header ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 10%;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #eee;
+}
+header .logo {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ff6600;
+  letter-spacing: 1px;
+}
+header nav a {
+  color: #333;
+  margin-left: 25px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s, transform 0.3s;
+}
+header nav a:hover {
+  color: #ff6600;
+  transform: translateY(-2px);
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  background: #f9f9f9;
+  color: #222;
+  text-align: center;
+  padding: 120px 20px;
+}
+.hero h1 {
+  font-size: 50px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.hero p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+.hero .btn {
+  background: linear-gradient(90deg, #ff6600, #ff9933);
+  color: #fff;
+  padding: 15px 40px;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.hero .btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(255,102,0,0.4);
+}
+
+/* ===== Sections ===== */
+section {
+  padding: 80px 10%;
+  text-align: center;
+  background: #fff;
+}
+h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #222;
+  font-weight: 700;
+}
+
+/* ===== Grid ===== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+/* ===== Cards / Products ===== */
+.card, .product {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover, .product:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+.card img, .product img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  object-fit: cover;
+}
+.card p, .product p {
+  font-weight: 600;
+  font-size: 16px;
+  margin-top: 5px;
+}
+
+/* ===== Buttons in Offer / CTA Sections ===== */
+.offer, .cta {
+  background: #ff6600;
+  color: #fff;
+  padding: 80px 10%;
+  border-radius: 15px;
+}
+.offer .btn, .cta .btn {
+  background: #fff;
+  color: #ff6600;
+  padding: 15px 40px;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.offer .btn:hover, .cta .btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(255,102,0,0.4);
+}
+
+/* ===== Newsletter ===== */
+.newsletter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  padding: 80px 10%;
+  background: #f9f9f9;
+}
+.newsletter input {
+  padding: 15px;
+  width: 320px;
+  border: 1px solid #ddd;
+  border-radius: 50px;
+  font-size: 16px;
+  outline: none;
+  transition: border 0.3s;
+}
+.newsletter input:focus {
+  border-color: #ff6600;
+}
+.newsletter button {
+  padding: 15px 40px;
+  border: none;
+  border-radius: 50px;
+  background: #ff6600;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.newsletter button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(255,102,0,0.4);
+}
+
+/* ===== Behind the Design Section ===== */
+.behind-design {
+  background: #f9f9f9;
+  padding: 80px 10%;
+  text-align: center;
+  border-radius: 15px;
+}
+.behind-design h2 {
+  font-size: 36px;
+  margin-bottom: 25px;
+  font-weight: 700;
+  color: #ff6600;
+}
+.behind-design p {
+  font-size: 18px;
+  margin-bottom: 20px;
+  line-height: 1.8;
+  color: #333;
+}
+
+/* ===== Instagram Link ===== */
+.instagram {
+  margin-top: 20px;
+}
+.insta-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.insta-link img {
+  width: 28px;
+  height: 28px;
+}
+.insta-link:hover {
+  color: #ff6600;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #f5f5f5;
+  color: #333;
+  text-align: center;
+  padding: 40px 10%;
+  font-size: 14px;
+  border-top: 1px solid #eee;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .hero h1 {
+    font-size: 36px;
+  }
+  section {
+    padding: 50px 5%;
+  }
+  .newsletter input {
+    width: 80%;
+  }
+}
